@@ -1,0 +1,7 @@
+{
+  "name": "AI Browser Agent",
+  "description": "An AI-powered browser agent that autonomously controls a web browser based on natural language commands. The agent analyzes visual content, generates actions, and provides voice feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
